@@ -1,0 +1,115 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, sans-serif; }
+body { overflow-x: hidden; background: #fff; color: #333; }
+
+/* HEADER */
+.main-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; position: sticky; top: 0; background: #fff; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+.main-logo { height: 40px; }
+.header-icons i { margin-left: 20px; font-size: 20px; cursor: pointer; color: #333; }
+
+/* --- SEARCH DROPDOWN (Sirf Upar Rahega) --- */
+.search-overlay {
+    position: fixed;
+    top: -150px;         /* Shuru mein upar chhupa rahega */
+    left: 0;
+    width: 100%;
+    height: 120px;       /* Poori screen ke bajaye sirf 120px height */
+    background: #ffffff; /* Pure white background */
+    z-index: 3000;
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Niche halki shadow */
+}
+
+/* Jab active ho toh sirf upar chipka rahega */
+.search-overlay.active {
+    top: 0; 
+}
+
+/* Search Box Styling */
+.search-box {
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd; /* Charo taraf halki border */
+    padding: 5px 15px;
+    border-radius: 5px;    /* Thode round corners */
+}
+
+.search-box input {
+    border: none;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    color: #bfa071;
+    cursor: pointer;
+}
+
+/* Close button ko side mein set karein */
+.close-search {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    cursor: pointer;
+    color: #333;
+}
+/* CART SIDEBAR */
+.cart-sidebar {
+    position: fixed; top: 0; right: -100%; width: 300px; height: 100%;
+    background: #fff; z-index: 4000; transition: 0.4s; padding: 30px;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+}
+.cart-sidebar.active { right: 0; }
+.close-cart, .close-search { position: absolute; top: 20px; right: 20px; font-size: 24px; cursor: pointer; color: #bfa071; }
+
+/* PRODUCT GRID */
+.section-container { padding: 40px 5%; text-align: center; }
+.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-top: 30px; }
+.product-card { background: #fff; text-align: left; }
+.img-container { position: relative; background: #f9f9f9; overflow: hidden; }
+.product-img { width: 100%; display: block; transition: 0.3s; }
+.save-badge { position: absolute; top: 10px; left: 10px; background: #e74c3c; color: #fff; padding: 4px 8px; font-size: 10px; font-weight: bold; }
+
+/* PRICE STYLING */
+.p-name { font-size: 14px; margin: 10px 0 5px; color: #555; }
+.price-now { color: #e74c3c; font-weight: bold; }
+.price-old { text-decoration: line-through; color: #999; font-size: 12px; margin-left: 5px; }
+
+/* SIDE MENU */
+.side-menu { position: fixed; top: 0; left: -100%; width: 280px; height: 100%; background: #fff; z-index: 5000; transition: 0.4s; padding: 40px 20px; }
+.side-menu.active { left: 0; }
+.side-links { list-style: none; margin-top: 30px; }
+.side-links li { margin: 20px 0; }
+.side-links a { text-decoration: none; color: #333; font-weight: bold; letter-spacing: 1px; }
+
+/* FOOTER */
+.main-footer { background: #111; color: #fff; padding: 40px; text-align: center; margin-top: 40px; }
+.main-footer h3 { color: #bfa071; margin-bottom: 15px; }
+/* Instagram ID ka stylish font */
+.social-icons p, .insta-id {
+    font-family: 'Montserrat', sans-serif; /* Clean professional font */
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #bfa071; /* Golden color jo KR Fashion ka theme hai */
+    margin-top: 10px;
+    font-size: 16px;
+    text-transform: lowercase; /* Insta IDs hamesha lowercase mein achi lagti hain */
+}
+
+/* Agar aapko cursive (handwriting) chahiye toh ye use karein */
+.insta-cursive {
+    font-family: 'Dancing Script', cursive;
+    font-size: 22px;
+    color: #fff;
+}

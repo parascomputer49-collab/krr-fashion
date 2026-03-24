@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KR Fashion | Premium Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="side-menu" id="sideMenu">
+        <div class="close-menu" id="closeBtn"><i class="fas fa-times"></i></div>
+        <ul class="side-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#women">WOMEN'S WEAR</a></li>
+            <li><a href="#men">MEN'S WEAR</a></li>
+            <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+    </div>
+
+    <div class="search-overlay" id="searchOverlay">
+        <div class="close-search" id="closeSearch"><i class="fas fa-times"></i></div>
+        <div class="search-box">
+            <input type="text" placeholder="Search for products...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="close-cart" id="closeCart"><i class="fas fa-times"></i></div>
+        <h3>Your Bag (0)</h3>
+        <div class="cart-items">
+            <p style="text-align:center; margin-top:50px; color:#999;">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="menu-icon" id="menuBtn"><i class="fas fa-bars"></i></div>
+        <div class="logo-area">
+            <h2 style="color: #bfa071; letter-spacing: 3px; cursor: pointer;">KR FASHION</h2>
+        </div>
+        <div class="header-icons">
+            <i class="fas fa-search" id="searchBtn"></i>
+            <i class="fas fa-shopping-bag" id="cartBtn"></i>
+        </div>
+    </header>
+
+    <section id="home" class="hero-banner">
+        <img src="images/main-banner.jpg" alt="Banner" style="width:100%; display: block;">
+    </section>
+
+    <section class="section-container" id="women">
+        <h2 class="category-title" style="text-align: center; margin: 40px 0; color: #333;">WOMEN'S ETHNIC COLLECTION</h2>
+        <div class="product-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 0 5%;">
+            
+            <div class="product-card">
+                <div class="img-container" style="background: #f9f9f9; position: relative;">
+                    <img src="images/women-prod1.jpg" alt="Product" style="width: 100%;">
+                    <div class="save-badge" style="position: absolute; top: 10px; left: 10px; background: red; color: white; padding: 2px 8px; font-size: 12px;">SAVE 28%</div>
+                </div>
+                <div class="product-info" style="padding: 10px 0;">
+                    <p style="font-size: 14px; color: #555;">Women Liva Cream Printed Kurta</p>
+                    <p style="font-weight: bold;">Rs. 2,598 <span style="text-decoration: line-through; color: #999; font-weight: normal; font-size: 12px;">Rs. 3,598</span></p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="images/women-prod2.jpg" alt="Product" style="width: 100%;">
+                </div>
+                <div class="product-info" style="padding: 10px 0;">
+                    <p style="font-size: 14px; color: #555;">Floral Blue Anarkali Set</p>
+                    <p style="font-weight: bold;">Rs. 3,200</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section-container" id="men">
+        <h2 class="category-title" style="text-align: center; margin: 40px 0; color: #333;">MEN'S PREMIUM WEAR</h2>
+        <div class="product-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 0 5%;">
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="images/men-prod1.jpg" alt="Product" style="width: 100%;">
+                </div>
+                <div class="product-info">
+                    <p style="font-size: 14px; color: #555;">Sky Blue Silk Kurta</p>
+                    <p style="font-weight: bold;">Rs. 1,899</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="images/men-prod2.jpg" alt="Product" style="width: 100%;">
+                </div>
+                <div class="product-info">
+                    <p style="font-size: 14px; color: #555;">Royal White Sherwani</p>
+                    <p style="font-weight: bold;">Rs. 5,499</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact" style="background: #111; color: #fff; padding: 50px 5%; margin-top: 50px; text-align: center;">
+        <h3 style="color: #bfa071; letter-spacing: 2px; margin-bottom: 20px;">CONTACT KR FASHION</h3>
+        <p style="margin: 10px 0;"><i class="fas fa-phone"></i> +91 7229802937</p>
+        <p style="margin: 10px 0;"><i class="fas fa-envelope"></i> info@krfashion.com</p>
+        <p style="margin: 20px 0; font-size: 14px; color: #888;">ratlam road arnod dist-pratapgarh , Rajasthan 312615</p>
+        <p style="margin: 20px 0; font-size: 14px; color: #888;">WEB DESINGER: VINEET MALVIY</p>
+        <div class="social-icons">
+    <i class="fab fa-instagram"></i>
+    <span class="insta-id">@vinay_malviy</span> 
+    </div>
+
+        <div class="social-icons" style="font-size: 24px;">
+            <i class="fab fa-instagram" style="margin: 0 10px; cursor: pointer;"></i>
+            <i class="fab fa-facebook" style="margin: 0 10px; cursor: pointer;"></i>
+        </div>
+        <p style="margin-top: 30px; font-size: 12px; border-top: 1px solid #333; padding-top: 20px; color: #666;">© 2026 KR FASHION. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        const sideMenu = document.getElementById('sideMenu');
+        const searchOverlay = document.getElementById('searchOverlay');
+        const cartSidebar = document.getElementById('cartSidebar');
+
+        const menuBtn = document.getElementById('menuBtn');
+        const searchBtn = document.getElementById('searchBtn');
+        const cartBtn = document.getElementById('cartBtn');
+
+        // OPEN
+        menuBtn.onclick = (e) => { e.stopPropagation(); sideMenu.classList.add('active'); };
+        searchBtn.onclick = (e) => { e.stopPropagation(); searchOverlay.classList.add('active'); };
+        cartBtn.onclick = (e) => { e.stopPropagation(); cartSidebar.classList.add('active'); };
+
+        // CLOSE
+        document.getElementById('closeBtn').onclick = () => sideMenu.classList.remove('active');
+        document.getElementById('closeSearch').onclick = () => searchOverlay.classList.remove('active');
+        document.getElementById('closeCart').onclick = () => cartSidebar.classList.remove('active');
+
+        // AUTO-CLOSE ON LINK CLICK (Side menu ke liye)
+        document.querySelectorAll('.side-links a').forEach(link => {
+            link.onclick = () => sideMenu.classList.remove('active');
+        });
+
+        // GLOBAL CLICK
+        window.onclick = (e) => {
+            if (!sideMenu.contains(e.target) && e.target !== menuBtn) sideMenu.classList.remove('active');
+            if (!searchOverlay.contains(e.target) && e.target !== searchBtn) searchOverlay.classList.remove('active');
+            if (!cartSidebar.contains(e.target) && e.target !== cartBtn) cartSidebar.classList.remove('active');
+        };
+    </script>
+</body>
+</html>
